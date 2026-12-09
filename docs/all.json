@@ -1,194 +1,6 @@
 [
   {
-    "uid": "9475637cd4273edd342b8dd2a38f22fe@hamcal",
-    "summary": "Weekly RTTY Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-25T01:45:00Z",
-    "end_utc": "2026-12-25T02:15:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f89253117c751d9a28584ddbc2f38024@hamcal",
-    "summary": "RAC Winter Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-27T00:00:00Z",
-    "end_utc": "2026-12-27T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "e7b1d4edd0fa1644c41f5dcabb858bbc@hamcal",
-    "summary": "SKCC Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T00:00:00Z",
-    "end_utc": "2026-12-23T02:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "be99d875f0ba31e8975da02f183b9e55@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T20:00:00Z",
-    "end_utc": "2026-12-18T21:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "cb0335ae13424f4362f06a350254fdf5@hamcal",
-    "summary": "OK DX RTTY Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-19T00:00:00Z",
-    "end_utc": "2026-12-19T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "0dd0b48b02d2e49445f194014a017b1e@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-11T20:00:00Z",
-    "end_utc": "2026-12-11T21:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f9331854ead06f48821e0cd8ff7bd9b8@hamcal",
-    "summary": "NAQCC CW Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-09T01:30:00Z",
-    "end_utc": "2026-12-09T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "a4cb69c65e8dbfb6154ffc6f2e598a7b@hamcal",
-    "summary": "OK1WC Memorial (MWC)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-14T16:30:00Z",
-    "end_utc": "2026-12-14T17:29:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "bea62d47a7821c07c34c7202f666624d@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-22T03:00:00Z",
-    "end_utc": "2026-12-22T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "cf19e723f6c7b0fb83db05497ba525ee@hamcal",
-    "summary": "ARRL Rookie Roundup\\, CW",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-20T18:00:00Z",
-    "end_utc": "2026-12-20T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "264bbe3185213b2e7acede250a3e73fa@hamcal",
-    "summary": "ARI 40/80 Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-12T13:00:00Z",
-    "end_utc": "2026-12-13T12:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "7ff23340a3215a5236eb5877734c2d17@hamcal",
-    "summary": "Weekly RTTY Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-18T01:45:00Z",
-    "end_utc": "2026-12-18T02:15:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "479d86502e43fbcae424efa72a6e8f33@hamcal",
-    "summary": "QCX Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T13:00:00Z",
-    "end_utc": "2026-12-28T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "2d8792eda0b4a309d1a7fb2d04bf8e0d@hamcal",
-    "summary": "OK1WC Memorial (MWC)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T16:30:00Z",
-    "end_utc": "2026-12-28T17:29:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "5691f902cf5b7df312c7c9213742f61d@hamcal",
+    "uid": "a441dc2d564316b9f2895a44733b96bf@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -197,21 +9,21 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-10T03:00:00Z",
-    "end_utc": "2026-12-10T04:00:00Z",
+    "start_utc": "2026-12-16T19:00:00Z",
+    "end_utc": "2026-12-16T20:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "631a68d2d018c9359d569bd9b70a3624@hamcal",
-    "summary": "A1Club AWT",
+    "uid": "1581214d9d57a3fcbc79c45fbf3cfa64@hamcal",
+    "summary": "Bogor Old and New Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-30T11:45:00Z",
-    "end_utc": "2026-12-30T13:00:00Z",
+    "start_utc": "2026-12-31T09:00:00Z",
+    "end_utc": "2026-12-31T23:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -229,7 +41,7 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "ef70efb18bcdba1cdf559cb448fa0352@hamcal",
+    "uid": "fb085cdaa6fc59d583b0eadc60f6d782@hamcal",
     "summary": "ICWC Medium Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -238,414 +50,8 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-21T13:00:00Z",
-    "end_utc": "2026-12-21T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "9f4ab3941e59f7ba24e57382c6911f46@hamcal",
-    "summary": "ARRL 10-Meter Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-12T00:00:00Z",
-    "end_utc": "2026-12-13T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "3af13d7d425fc8652de34126940452cb@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-28T19:00:00Z",
-    "end_utc": "2026-12-28T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "a441dc2d564316b9f2895a44733b96bf@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-16T19:00:00Z",
-    "end_utc": "2026-12-16T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "fa5a6fd66b1c9ea996c528dab5e5d4ba@hamcal",
-    "summary": "QRP Fox Hunt",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T02:00:00Z",
-    "end_utc": "2026-12-23T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f7428f2864e4698a16bd94f2e7b62d49@hamcal",
-    "summary": "Phone Weekly Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "phone"
-    ],
-    "mode": "PHONE",
-    "start_utc": "2026-12-23T02:30:00Z",
-    "end_utc": "2026-12-23T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "1581214d9d57a3fcbc79c45fbf3cfa64@hamcal",
-    "summary": "Bogor Old and New Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-31T09:00:00Z",
-    "end_utc": "2026-12-31T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "910de763076627baaaf91893f2017730@hamcal",
-    "summary": "VHF-UHF FT8 Activity Contest-NA",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-10T00:00:00Z",
-    "end_utc": "2026-12-10T05:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "a0253cb349caf610e8c98fa8a6bb4bb4@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-17T03:00:00Z",
-    "end_utc": "2026-12-17T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "d0e78a0fc913fdc60b9be60e51a7ab7b@hamcal",
-    "summary": "Phone Weekly Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "phone"
-    ],
-    "mode": "PHONE",
-    "start_utc": "2026-12-30T02:30:00Z",
-    "end_utc": "2026-12-30T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "72f27ae8352c5d464c4ea6f98ffdbc79@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-14T00:00:00Z",
-    "end_utc": "2026-12-14T01:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "a776adaef40cf6c651e0567eb8ee71ee@hamcal",
-    "summary": "QRP Fox Hunt",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-11T02:00:00Z",
-    "end_utc": "2026-12-11T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "37419842871188f325efede402334f16@hamcal",
-    "summary": "NAQCC CW Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-16T01:30:00Z",
-    "end_utc": "2026-12-16T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "d2b7c4677aeb640785e7d6a4484fb3d0@hamcal",
-    "summary": "VHF-UHF FT8 Activity Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-16T17:00:00Z",
-    "end_utc": "2026-12-16T21:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "01ea3f143fc6d2d73b2ec9a49f7b2ad0@hamcal",
-    "summary": "A1Club AWT",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-09T11:45:00Z",
-    "end_utc": "2026-12-09T13:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b66f981f4dfc2bc3dcdf3fa8fbb18c68@hamcal",
-    "summary": "Run for the Bacon QRP Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-20T23:00:00Z",
-    "end_utc": "2026-12-21T01:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b29ecdf8d0e6caafa9919f4b94d10510@hamcal",
-    "summary": "A1Club AWT",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-16T11:45:00Z",
-    "end_utc": "2026-12-16T13:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "450df2cfa4bd14b27974218f00663f2c@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-14T13:00:00Z",
-    "end_utc": "2026-12-14T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f5881f200f3bec35bd1423b78a85efc8@hamcal",
-    "summary": "9A DX Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-19T14:00:00Z",
-    "end_utc": "2026-12-20T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "2f68d939106cc68d276b75c43f35a9d8@hamcal",
-    "summary": "QRP ARCI Holiday Homebrew Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-13T20:00:00Z",
-    "end_utc": "2026-12-13T23:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "0f4b8aa5fdde93c5d12d84d6162ce8de@hamcal",
-    "summary": "Mini-Test 40",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T17:00:00Z",
-    "end_utc": "2026-12-23T17:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c9b0ced1eddd8e5045afa6b7cfc1d3ed@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-10T07:00:00Z",
-    "end_utc": "2026-12-10T08:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "5f0654c5dd445ddfac4141edd6179147@hamcal",
-    "summary": "A1Club AWT",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T11:45:00Z",
-    "end_utc": "2026-12-23T13:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b31c2536f9b1ef919b983fbec6737473@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-28T13:00:00Z",
-    "end_utc": "2026-12-28T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "0cc9c30434bc12aeb4a4b45c31a3df0e@hamcal",
-    "summary": "Weekly RTTY Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-11T01:45:00Z",
-    "end_utc": "2026-12-11T02:15:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "d216b08cf6e7e9f3339c04272907d130@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-09T19:00:00Z",
-    "end_utc": "2026-12-09T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c066d5903ffef65a583eb3673d4ed799@hamcal",
-    "summary": "TRC Digi Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-12T06:00:00Z",
-    "end_utc": "2026-12-13T18:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f435f216c83573cfa0059ad3f2313991@hamcal",
-    "summary": "YOTA Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T10:00:00Z",
-    "end_utc": "2026-12-28T21:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "997801ed1201a3211551af8e52ca4748@hamcal",
-    "summary": "Tuesday's Telegraphy Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-22T19:30:00Z",
-    "end_utc": "2026-12-22T20:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c0fe7b20cb16b065f093d23d3c5a668f@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-29T03:00:00Z",
-    "end_utc": "2026-12-29T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "9bf4b1dcd991018d2701f4d98f4286db@hamcal",
-    "summary": "DARC CW-Training Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-08T18:00:00Z",
-    "end_utc": "2026-12-08T18:59:00Z",
+    "start_utc": "2026-12-15T03:00:00Z",
+    "end_utc": "2026-12-15T04:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -663,34 +69,7 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "3fb821d2dc4fb66741ca486afa805204@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-25T20:00:00Z",
-    "end_utc": "2026-12-25T21:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c50a79392e6b78b49dd82e07eb71f72e@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-09T13:00:00Z",
-    "end_utc": "2026-12-09T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "fb085cdaa6fc59d583b0eadc60f6d782@hamcal",
+    "uid": "bea62d47a7821c07c34c7202f666624d@hamcal",
     "summary": "ICWC Medium Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -699,100 +78,48 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-15T03:00:00Z",
-    "end_utc": "2026-12-15T04:00:00Z",
+    "start_utc": "2026-12-22T03:00:00Z",
+    "end_utc": "2026-12-22T04:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "d1b20c5ea07d0ee597f3b56320442690@hamcal",
-    "summary": "K1USN Slow Speed Test",
+    "uid": "a4cb69c65e8dbfb6154ffc6f2e598a7b@hamcal",
+    "summary": "OK1WC Memorial (MWC)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-21T00:00:00Z",
-    "end_utc": "2026-12-21T01:00:00Z",
+    "start_utc": "2026-12-14T16:30:00Z",
+    "end_utc": "2026-12-14T17:29:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "ddc9e453f99347f66368310858d6319a@hamcal",
-    "summary": "Tuesday's Telegraphy Contest",
+    "uid": "a776adaef40cf6c651e0567eb8ee71ee@hamcal",
+    "summary": "QRP Fox Hunt",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-15T19:30:00Z",
-    "end_utc": "2026-12-15T20:30:00Z",
+    "start_utc": "2026-12-11T02:00:00Z",
+    "end_utc": "2026-12-11T03:30:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "06ec2457a38353ca93589a5fc52c52c9@hamcal",
-    "summary": "CWops Test (CWT)",
+    "uid": "c066d5903ffef65a583eb3673d4ed799@hamcal",
+    "summary": "TRC Digi Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest",
-      "cw"
+      "digital"
     ],
-    "mode": "CW",
-    "start_utc": "2026-12-17T07:00:00Z",
-    "end_utc": "2026-12-17T08:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "9929ca854f6f64e98e24f6c3dfd953c4@hamcal",
-    "summary": "NCCC Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-25T02:30:00Z",
-    "end_utc": "2026-12-25T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "ff81ccf5b70a70e0368206818055d443@hamcal",
-    "summary": "Mini-Test 40",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-09T17:00:00Z",
-    "end_utc": "2026-12-09T17:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "01e5d11103ff9a814793b58d86901b92@hamcal",
-    "summary": "Mini-Test 80",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-16T18:00:00Z",
-    "end_utc": "2026-12-16T18:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "26c6e32341ab0ad9c78bbac219d0c09d@hamcal",
-    "summary": "AGB-Party Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T16:00:00Z",
-    "end_utc": "2026-12-18T17:00:00Z",
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-12T06:00:00Z",
+    "end_utc": "2026-12-13T18:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -810,87 +137,7 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "f317b601da61dac3a72342cd23ad9c7c@hamcal",
-    "summary": "Worldwide Sideband Activity Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-29T01:00:00Z",
-    "end_utc": "2026-12-29T01:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "3423c182150b84bcbda148f84bbb3d88@hamcal",
-    "summary": "NCCC FT4 Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-11T01:00:00Z",
-    "end_utc": "2026-12-11T01:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "cb9e7a66ae941f8f35023fd21a1b3942@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-21T19:00:00Z",
-    "end_utc": "2026-12-21T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "00b4ed5110e23cdfa1948ddabdc60bd5@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T00:00:00Z",
-    "end_utc": "2026-12-28T01:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "196013062af1024c9e12f1aba8cd8fd4@hamcal",
-    "summary": "Worldwide Sideband Activity Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-22T01:00:00Z",
-    "end_utc": "2026-12-22T01:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "64b52d4c1c8fcb380dd9908641e53f96@hamcal",
-    "summary": "QCX Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T19:00:00Z",
-    "end_utc": "2026-12-28T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "599a2bdae40f37bc6da212840fbc299c@hamcal",
+    "uid": "9929ca854f6f64e98e24f6c3dfd953c4@hamcal",
     "summary": "NCCC Sprint",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -898,22 +145,48 @@
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-11T02:30:00Z",
-    "end_utc": "2026-12-11T03:00:00Z",
+    "start_utc": "2026-12-25T02:30:00Z",
+    "end_utc": "2026-12-25T03:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "ac3ea528a3d2a2bb79f88a46e2ddf1d9@hamcal",
-    "summary": "Phone Weekly Test",
+    "uid": "910de763076627baaaf91893f2017730@hamcal",
+    "summary": "VHF-UHF FT8 Activity Contest-NA",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest",
-      "phone"
+      "digital"
     ],
-    "mode": "PHONE",
-    "start_utc": "2026-12-09T02:30:00Z",
-    "end_utc": "2026-12-09T03:00:00Z",
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-10T00:00:00Z",
+    "end_utc": "2026-12-10T05:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f709a08dc41886eba379d92e5d296b77@hamcal",
+    "summary": "Worldwide Sideband Activity Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-15T01:00:00Z",
+    "end_utc": "2026-12-15T01:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "124ed7c8858ac0ae1a8176524cd811cc@hamcal",
+    "summary": "QRP Fox Hunt",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-18T02:00:00Z",
+    "end_utc": "2026-12-18T03:30:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -931,32 +204,6 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "124ed7c8858ac0ae1a8176524cd811cc@hamcal",
-    "summary": "QRP Fox Hunt",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T02:00:00Z",
-    "end_utc": "2026-12-18T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "d85d4fc82f4316d48806920792097255@hamcal",
-    "summary": "QCX Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-29T03:00:00Z",
-    "end_utc": "2026-12-29T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
     "uid": "922f76efa0a39e2983898fa4fde7c485@hamcal",
     "summary": "Tuesday's Telegraphy Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -970,20 +217,155 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "fa5dbe5fd7848be10b918f70ae78a247@hamcal",
-    "summary": "International Naval Contest",
+    "uid": "f5881f200f3bec35bd1423b78a85efc8@hamcal",
+    "summary": "9A DX Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-12T16:00:00Z",
-    "end_utc": "2026-12-13T15:59:00Z",
+    "start_utc": "2026-12-19T14:00:00Z",
+    "end_utc": "2026-12-20T14:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "d8969e45ab6606933040b23efcec3d2e@hamcal",
+    "uid": "26c6e32341ab0ad9c78bbac219d0c09d@hamcal",
+    "summary": "AGB-Party Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-18T16:00:00Z",
+    "end_utc": "2026-12-18T17:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "5691f902cf5b7df312c7c9213742f61d@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-10T03:00:00Z",
+    "end_utc": "2026-12-10T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "3423c182150b84bcbda148f84bbb3d88@hamcal",
+    "summary": "NCCC FT4 Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-11T01:00:00Z",
+    "end_utc": "2026-12-11T01:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "c0fe7b20cb16b065f093d23d3c5a668f@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-29T03:00:00Z",
+    "end_utc": "2026-12-29T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "5f0654c5dd445ddfac4141edd6179147@hamcal",
+    "summary": "A1Club AWT",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T11:45:00Z",
+    "end_utc": "2026-12-23T13:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "ddc9e453f99347f66368310858d6319a@hamcal",
+    "summary": "Tuesday's Telegraphy Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-15T19:30:00Z",
+    "end_utc": "2026-12-15T20:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d0e78a0fc913fdc60b9be60e51a7ab7b@hamcal",
+    "summary": "Phone Weekly Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "phone"
+    ],
+    "mode": "PHONE",
+    "start_utc": "2026-12-30T02:30:00Z",
+    "end_utc": "2026-12-30T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "ef70efb18bcdba1cdf559cb448fa0352@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-21T13:00:00Z",
+    "end_utc": "2026-12-21T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "599a2bdae40f37bc6da212840fbc299c@hamcal",
+    "summary": "NCCC Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-11T02:30:00Z",
+    "end_utc": "2026-12-11T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "0dd0b48b02d2e49445f194014a017b1e@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-11T20:00:00Z",
+    "end_utc": "2026-12-11T21:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "a6fdd377bb1e8116bfd3c8fc8aa34457@hamcal",
     "summary": "Mini-Test 80",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -991,34 +373,22 @@
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-09T18:00:00Z",
-    "end_utc": "2026-12-09T18:59:00Z",
+    "start_utc": "2026-12-30T18:00:00Z",
+    "end_utc": "2026-12-30T18:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "4d621597651a56f43cebb1fae313a697@hamcal",
-    "summary": "PODXS 070 Club Triple Play Low Band Sprint",
+    "uid": "cb9e7a66ae941f8f35023fd21a1b3942@hamcal",
+    "summary": "ICWC Medium Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
-      "contest"
+      "contest",
+      "cw"
     ],
-    "mode": "",
-    "start_utc": "2026-12-12T00:00:00Z",
-    "end_utc": "2026-12-14T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b5830f1399c13f88ce506d18d911fc54@hamcal",
-    "summary": "Walk for the Bacon QRP Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-17T00:00:00Z",
-    "end_utc": "2026-12-17T01:00:00Z",
+    "mode": "CW",
+    "start_utc": "2026-12-21T19:00:00Z",
+    "end_utc": "2026-12-21T20:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1036,6 +406,46 @@
     "source": "wa7bnm-gcal"
   },
   {
+    "uid": "d1b20c5ea07d0ee597f3b56320442690@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-21T00:00:00Z",
+    "end_utc": "2026-12-21T01:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "0cc9c30434bc12aeb4a4b45c31a3df0e@hamcal",
+    "summary": "Weekly RTTY Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-11T01:45:00Z",
+    "end_utc": "2026-12-11T02:15:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "b29ecdf8d0e6caafa9919f4b94d10510@hamcal",
+    "summary": "A1Club AWT",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-16T11:45:00Z",
+    "end_utc": "2026-12-16T13:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
     "uid": "add7e1f87e1d6d741db7d28580b2e081@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -1050,7 +460,156 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "a6fdd377bb1e8116bfd3c8fc8aa34457@hamcal",
+    "uid": "c9b0ced1eddd8e5045afa6b7cfc1d3ed@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-10T07:00:00Z",
+    "end_utc": "2026-12-10T08:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "9720f74a4b7dd0fa651b83f32e1359b4@hamcal",
+    "summary": "QRP Fox Hunt",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-16T02:00:00Z",
+    "end_utc": "2026-12-16T03:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f7428f2864e4698a16bd94f2e7b62d49@hamcal",
+    "summary": "Phone Weekly Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "phone"
+    ],
+    "mode": "PHONE",
+    "start_utc": "2026-12-23T02:30:00Z",
+    "end_utc": "2026-12-23T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "264bbe3185213b2e7acede250a3e73fa@hamcal",
+    "summary": "ARI 40/80 Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-12T13:00:00Z",
+    "end_utc": "2026-12-13T12:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "2f68d939106cc68d276b75c43f35a9d8@hamcal",
+    "summary": "QRP ARCI Holiday Homebrew Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-13T20:00:00Z",
+    "end_utc": "2026-12-13T23:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "b31c2536f9b1ef919b983fbec6737473@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-28T13:00:00Z",
+    "end_utc": "2026-12-28T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "3af13d7d425fc8652de34126940452cb@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-28T19:00:00Z",
+    "end_utc": "2026-12-28T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "a0253cb349caf610e8c98fa8a6bb4bb4@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-17T03:00:00Z",
+    "end_utc": "2026-12-17T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "479d86502e43fbcae424efa72a6e8f33@hamcal",
+    "summary": "QCX Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T13:00:00Z",
+    "end_utc": "2026-12-28T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "00b4ed5110e23cdfa1948ddabdc60bd5@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T00:00:00Z",
+    "end_utc": "2026-12-28T01:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "cb0335ae13424f4362f06a350254fdf5@hamcal",
+    "summary": "OK DX RTTY Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-19T00:00:00Z",
+    "end_utc": "2026-12-19T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "01e5d11103ff9a814793b58d86901b92@hamcal",
     "summary": "Mini-Test 80",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -1058,21 +617,8 @@
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-30T18:00:00Z",
-    "end_utc": "2026-12-30T18:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f709a08dc41886eba379d92e5d296b77@hamcal",
-    "summary": "Worldwide Sideband Activity Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-15T01:00:00Z",
-    "end_utc": "2026-12-15T01:59:00Z",
+    "start_utc": "2026-12-16T18:00:00Z",
+    "end_utc": "2026-12-16T18:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1089,6 +635,72 @@
     "source": "wa7bnm-gcal"
   },
   {
+    "uid": "fa5a6fd66b1c9ea996c528dab5e5d4ba@hamcal",
+    "summary": "QRP Fox Hunt",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T02:00:00Z",
+    "end_utc": "2026-12-23T03:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f89253117c751d9a28584ddbc2f38024@hamcal",
+    "summary": "RAC Winter Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-27T00:00:00Z",
+    "end_utc": "2026-12-27T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d85d4fc82f4316d48806920792097255@hamcal",
+    "summary": "QCX Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-29T03:00:00Z",
+    "end_utc": "2026-12-29T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "196013062af1024c9e12f1aba8cd8fd4@hamcal",
+    "summary": "Worldwide Sideband Activity Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-22T01:00:00Z",
+    "end_utc": "2026-12-22T01:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d216b08cf6e7e9f3339c04272907d130@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-09T19:00:00Z",
+    "end_utc": "2026-12-09T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
     "uid": "abfe22ea1f936eb2fe7c4f1f502f7605@hamcal",
     "summary": "Mini-Test 80",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -1102,16 +714,30 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "9720f74a4b7dd0fa651b83f32e1359b4@hamcal",
-    "summary": "QRP Fox Hunt",
+    "uid": "cf19e723f6c7b0fb83db05497ba525ee@hamcal",
+    "summary": "ARRL Rookie Roundup\\, CW",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-20T18:00:00Z",
+    "end_utc": "2026-12-20T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "b66f981f4dfc2bc3dcdf3fa8fbb18c68@hamcal",
+    "summary": "Run for the Bacon QRP Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-16T02:00:00Z",
-    "end_utc": "2026-12-16T03:30:00Z",
+    "start_utc": "2026-12-20T23:00:00Z",
+    "end_utc": "2026-12-21T01:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1129,59 +755,99 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "220624ced96643f7666243f2df99b742@hamcal",
-    "summary": "RAEM Contest",
+    "uid": "3fb821d2dc4fb66741ca486afa805204@hamcal",
+    "summary": "K1USN Slow Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-27T00:00:00Z",
-    "end_utc": "2026-12-27T11:59:00Z",
+    "start_utc": "2026-12-25T20:00:00Z",
+    "end_utc": "2026-12-25T21:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "ccbbbe9c05bddfbdbddcd72415df00a1@hamcal",
-    "summary": "QRP Fox Hunt",
+    "uid": "631a68d2d018c9359d569bd9b70a3624@hamcal",
+    "summary": "A1Club AWT",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-09T02:00:00Z",
-    "end_utc": "2026-12-09T03:30:00Z",
+    "start_utc": "2026-12-30T11:45:00Z",
+    "end_utc": "2026-12-30T13:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "55d6c7b985d40e56503e37fab777ce75@hamcal",
-    "summary": "Mini-Test 40",
+    "uid": "b5830f1399c13f88ce506d18d911fc54@hamcal",
+    "summary": "Walk for the Bacon QRP Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-16T17:00:00Z",
-    "end_utc": "2026-12-16T17:59:00Z",
+    "start_utc": "2026-12-17T00:00:00Z",
+    "end_utc": "2026-12-17T01:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "5c49a25f33818447eb31bde4deb11540@hamcal",
-    "summary": "Tuesday's Telegraphy Contest",
+    "uid": "fa5dbe5fd7848be10b918f70ae78a247@hamcal",
+    "summary": "International Naval Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-08T19:30:00Z",
-    "end_utc": "2026-12-08T20:30:00Z",
+    "start_utc": "2026-12-12T16:00:00Z",
+    "end_utc": "2026-12-13T15:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "21533f81f0ca8a06123889033d719977@hamcal",
+    "uid": "e7b1d4edd0fa1644c41f5dcabb858bbc@hamcal",
+    "summary": "SKCC Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T00:00:00Z",
+    "end_utc": "2026-12-23T02:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "2d8792eda0b4a309d1a7fb2d04bf8e0d@hamcal",
+    "summary": "OK1WC Memorial (MWC)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T16:30:00Z",
+    "end_utc": "2026-12-28T17:29:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "450df2cfa4bd14b27974218f00663f2c@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-14T13:00:00Z",
+    "end_utc": "2026-12-14T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "06ec2457a38353ca93589a5fc52c52c9@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -1190,60 +856,220 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-30T13:00:00Z",
-    "end_utc": "2026-12-30T14:00:00Z",
+    "start_utc": "2026-12-17T07:00:00Z",
+    "end_utc": "2026-12-17T08:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "4d7562e85b8e5941c33715ccd14be937@hamcal",
-    "summary": "Walk for the Bacon QRP Contest",
+    "uid": "9475637cd4273edd342b8dd2a38f22fe@hamcal",
+    "summary": "Weekly RTTY Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-25T01:45:00Z",
+    "end_utc": "2026-12-25T02:15:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f435f216c83573cfa0059ad3f2313991@hamcal",
+    "summary": "YOTA Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-18T02:00:00Z",
-    "end_utc": "2026-12-18T03:00:00Z",
+    "start_utc": "2026-12-28T10:00:00Z",
+    "end_utc": "2026-12-28T21:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "c269ba6ae101869c2654383bda2af170@hamcal",
-    "summary": "Feld Hell Sprint",
+    "uid": "be99d875f0ba31e8975da02f183b9e55@hamcal",
+    "summary": "K1USN Slow Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-19T00:00:00Z",
-    "end_utc": "2026-12-19T23:59:00Z",
+    "start_utc": "2026-12-18T20:00:00Z",
+    "end_utc": "2026-12-18T21:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "c653545310427c69495405bb3ba2963b@hamcal",
-    "summary": "DARC Christmas Contest",
+    "uid": "997801ed1201a3211551af8e52ca4748@hamcal",
+    "summary": "Tuesday's Telegraphy Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-26T08:30:00Z",
-    "end_utc": "2026-12-26T10:59:00Z",
+    "start_utc": "2026-12-22T19:30:00Z",
+    "end_utc": "2026-12-22T20:30:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "4aad19f46bc4838da00351df2be4e300@hamcal",
-    "summary": "4 States QRP Group Second Sunday Sprint",
+    "uid": "9f4ab3941e59f7ba24e57382c6911f46@hamcal",
+    "summary": "ARRL 10-Meter Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-14T01:00:00Z",
-    "end_utc": "2026-12-14T03:00:00Z",
+    "start_utc": "2026-12-12T00:00:00Z",
+    "end_utc": "2026-12-13T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "64b52d4c1c8fcb380dd9908641e53f96@hamcal",
+    "summary": "QCX Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T19:00:00Z",
+    "end_utc": "2026-12-28T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "7ff23340a3215a5236eb5877734c2d17@hamcal",
+    "summary": "Weekly RTTY Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-18T01:45:00Z",
+    "end_utc": "2026-12-18T02:15:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "0f4b8aa5fdde93c5d12d84d6162ce8de@hamcal",
+    "summary": "Mini-Test 40",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T17:00:00Z",
+    "end_utc": "2026-12-23T17:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "72f27ae8352c5d464c4ea6f98ffdbc79@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-14T00:00:00Z",
+    "end_utc": "2026-12-14T01:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d8969e45ab6606933040b23efcec3d2e@hamcal",
+    "summary": "Mini-Test 80",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-09T18:00:00Z",
+    "end_utc": "2026-12-09T18:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "ff81ccf5b70a70e0368206818055d443@hamcal",
+    "summary": "Mini-Test 40",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-09T17:00:00Z",
+    "end_utc": "2026-12-09T17:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "4d621597651a56f43cebb1fae313a697@hamcal",
+    "summary": "PODXS 070 Club Triple Play Low Band Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-12T00:00:00Z",
+    "end_utc": "2026-12-14T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d2b7c4677aeb640785e7d6a4484fb3d0@hamcal",
+    "summary": "VHF-UHF FT8 Activity Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-16T17:00:00Z",
+    "end_utc": "2026-12-16T21:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f317b601da61dac3a72342cd23ad9c7c@hamcal",
+    "summary": "Worldwide Sideband Activity Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-29T01:00:00Z",
+    "end_utc": "2026-12-29T01:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "37419842871188f325efede402334f16@hamcal",
+    "summary": "NAQCC CW Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-16T01:30:00Z",
+    "end_utc": "2026-12-16T03:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "e823a8d3935f914b67e74f3a41b6b34e@hamcal",
+    "summary": "Stew Perry Topband Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-26T15:00:00Z",
+    "end_utc": "2026-12-27T15:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1260,97 +1086,42 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "732d63204cf577576608e9b9f7770d45@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-14T19:00:00Z",
-    "end_utc": "2026-12-14T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "58d8aa38ac779583ccd8fce689588e9c@hamcal",
-    "summary": "NCCC Sprint",
+    "uid": "4d7562e85b8e5941c33715ccd14be937@hamcal",
+    "summary": "Walk for the Bacon QRP Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-18T02:30:00Z",
+    "start_utc": "2026-12-18T02:00:00Z",
     "end_utc": "2026-12-18T03:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "b7dd0295668b1b86fb0596f5c1890571@hamcal",
-    "summary": "NTC QSO Party",
+    "uid": "2eebf878d29eba5dd766eda447f65bbc@hamcal",
+    "summary": "Mini-Test 40",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-17T19:00:00Z",
-    "end_utc": "2026-12-17T20:00:00Z",
+    "start_utc": "2026-12-30T17:00:00Z",
+    "end_utc": "2026-12-30T17:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "c18d18e98b7fb756d4b251af84377ed2@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-24T07:00:00Z",
-    "end_utc": "2026-12-24T08:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "9b2c0b756d133de0d3c368a65239125f@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-24T03:00:00Z",
-    "end_utc": "2026-12-24T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "2557129198a14a0ae5235154d08f9b2d@hamcal",
-    "summary": "SKCC Weekend Sprintathon",
+    "uid": "c269ba6ae101869c2654383bda2af170@hamcal",
+    "summary": "Feld Hell Sprint",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-12T12:00:00Z",
-    "end_utc": "2026-12-13T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "e823a8d3935f914b67e74f3a41b6b34e@hamcal",
-    "summary": "Stew Perry Topband Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-26T15:00:00Z",
-    "end_utc": "2026-12-27T15:00:00Z",
+    "start_utc": "2026-12-19T00:00:00Z",
+    "end_utc": "2026-12-19T23:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1368,17 +1139,111 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "fa87e0e2d3cd0f2749739fc2f9dbc983@hamcal",
-    "summary": "NCCC FT4 Sprint",
+    "uid": "732d63204cf577576608e9b9f7770d45@hamcal",
+    "summary": "ICWC Medium Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest",
-      "digital"
+      "cw"
     ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-25T01:00:00Z",
-    "end_utc": "2026-12-25T01:30:00Z",
+    "mode": "CW",
+    "start_utc": "2026-12-14T19:00:00Z",
+    "end_utc": "2026-12-14T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "9b2c0b756d133de0d3c368a65239125f@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-24T03:00:00Z",
+    "end_utc": "2026-12-24T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "4aad19f46bc4838da00351df2be4e300@hamcal",
+    "summary": "4 States QRP Group Second Sunday Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-14T01:00:00Z",
+    "end_utc": "2026-12-14T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "c18d18e98b7fb756d4b251af84377ed2@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-24T07:00:00Z",
+    "end_utc": "2026-12-24T08:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "58d8aa38ac779583ccd8fce689588e9c@hamcal",
+    "summary": "NCCC Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-18T02:30:00Z",
+    "end_utc": "2026-12-18T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "c653545310427c69495405bb3ba2963b@hamcal",
+    "summary": "DARC Christmas Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-26T08:30:00Z",
+    "end_utc": "2026-12-26T10:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "220624ced96643f7666243f2df99b742@hamcal",
+    "summary": "RAEM Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-27T00:00:00Z",
+    "end_utc": "2026-12-27T11:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "382634c5b00538f34e91c278b1943255@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-16T13:00:00Z",
+    "end_utc": "2026-12-16T14:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1396,7 +1261,34 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "2eebf878d29eba5dd766eda447f65bbc@hamcal",
+    "uid": "fa87e0e2d3cd0f2749739fc2f9dbc983@hamcal",
+    "summary": "NCCC FT4 Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-25T01:00:00Z",
+    "end_utc": "2026-12-25T01:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "2557129198a14a0ae5235154d08f9b2d@hamcal",
+    "summary": "SKCC Weekend Sprintathon",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-12T12:00:00Z",
+    "end_utc": "2026-12-13T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "55d6c7b985d40e56503e37fab777ce75@hamcal",
     "summary": "Mini-Test 40",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -1404,12 +1296,25 @@
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-30T17:00:00Z",
-    "end_utc": "2026-12-30T17:59:00Z",
+    "start_utc": "2026-12-16T17:00:00Z",
+    "end_utc": "2026-12-16T17:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "382634c5b00538f34e91c278b1943255@hamcal",
+    "uid": "b7dd0295668b1b86fb0596f5c1890571@hamcal",
+    "summary": "NTC QSO Party",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-17T19:00:00Z",
+    "end_utc": "2026-12-17T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "21533f81f0ca8a06123889033d719977@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -1418,8 +1323,8 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-16T13:00:00Z",
-    "end_utc": "2026-12-16T14:00:00Z",
+    "start_utc": "2026-12-30T13:00:00Z",
+    "end_utc": "2026-12-30T14:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -1473,1240 +1378,5 @@
     "start_utc": "2027-06-26T00:00:00Z",
     "end_utc": "2027-06-28T00:00:00Z",
     "source": "arrl-field-day"
-  },
-  {
-    "uid": "c457a9e088e313fc8f91f1c7a53a8d58@hamcal",
-    "summary": "12/12/2026\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-11T00:00:00Z",
-    "end_utc": "2026-12-12T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "89caa761fa9e968d8e3caa0144036391@hamcal",
-    "summary": "Blount County Amateur Radio Club Annual Freezefest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-02T00:00:00Z",
-    "end_utc": "2027-01-03T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "3f94a33797d1c825010d606c7a8b6d81@hamcal",
-    "summary": "Greenwood Amateur Radio Society Hamfest \t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-09T00:00:00Z",
-    "end_utc": "2027-01-10T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "42f9d9255a7f6ba3cc3b5e1b64f69cf6@hamcal",
-    "summary": "Skyline Amateur Radio Club Winter Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-09T00:00:00Z",
-    "end_utc": "2027-01-10T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "26e30204aba9cc33c3bbd92f4c2e2e3f@hamcal",
-    "summary": "TARCFest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-09T00:00:00Z",
-    "end_utc": "2027-01-10T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "169ddcc74f3842946c05a37dcc83c776@hamcal",
-    "summary": "Winterfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-09T00:00:00Z",
-    "end_utc": "2027-01-10T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "2f9d8b50c331b53f7ec30af0686e9e51@hamcal",
-    "summary": "01/16/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-15T00:00:00Z",
-    "end_utc": "2027-01-16T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "d6af4fcd41a2322b1c1fc26426a45e14@hamcal",
-    "summary": "Winter 2027 Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-16T00:00:00Z",
-    "end_utc": "2027-01-17T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "e7193ad61a844e9e188d045e553d8630@hamcal",
-    "summary": "01/23/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-17T00:00:00Z",
-    "end_utc": "2027-01-18T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "96fb4c6049dd5b491299c552bbf11bf1@hamcal",
-    "summary": "SCARF Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-17T00:00:00Z",
-    "end_utc": "2027-01-18T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "f5816632cb65e8cb51f88f6a94c34365@hamcal",
-    "summary": "Ham Radio Swap Meet\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-23T00:00:00Z",
-    "end_utc": "2027-01-24T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "b797c0d8920b17b89456005b248b0c22@hamcal",
-    "summary": "Jack Lunsford NT7MM Memorial Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-23T00:00:00Z",
-    "end_utc": "2027-01-24T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "f1e15a5c743a979f5285090614b4de6e@hamcal",
-    "summary": "Winterfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-23T00:00:00Z",
-    "end_utc": "2027-01-24T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "f1d3fce3d79ecc69063d9489a7e12a6c@hamcal",
-    "summary": "01/30/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-29T00:00:00Z",
-    "end_utc": "2027-01-30T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "851ee83650f07b4dbacea820be37b616@hamcal",
-    "summary": "31st Annual Albuquerque Amateur Radio Winter Tailgate\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-01-30T00:00:00Z",
-    "end_utc": "2027-01-31T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "198f934a1b29cb343bfb5a62f733ba55@hamcal",
-    "summary": "CARC Annual Ham Radio Swap-n-Shop\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-06T00:00:00Z",
-    "end_utc": "2027-02-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "e7a41a83d2b8e1fe638431855c186875@hamcal",
-    "summary": "Mine Creek ARC Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-06T00:00:00Z",
-    "end_utc": "2027-02-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "b0414137d108bf6159fa2a3777afbb5d@hamcal",
-    "summary": "MPARC Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-06T00:00:00Z",
-    "end_utc": "2027-02-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "e74ed6e5bada1f61c11653c7027fcd0c@hamcal",
-    "summary": "Struthers ROAR Mid-Winter Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-06T00:00:00Z",
-    "end_utc": "2027-02-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "5825f524b7e130fdae366394cf80eb89@hamcal",
-    "summary": "02/14/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-12T00:00:00Z",
-    "end_utc": "2027-02-13T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "4b2ce141d835a43a3bbcfda647f243e8@hamcal",
-    "summary": "Algonquin Amateur Radio Club Flea Market\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-13T00:00:00Z",
-    "end_utc": "2027-02-14T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "57d75774f112f5a46ba1fe81e36a29e3@hamcal",
-    "summary": "Hendricks County Hamfest, ARRL Indiana Section Convention \t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-13T00:00:00Z",
-    "end_utc": "2027-02-14T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "9b52d1bc8c72c42826d809a7d51985d9@hamcal",
-    "summary": "The Winter Swapfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-14T00:00:00Z",
-    "end_utc": "2027-02-15T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "2afdcfb5d8e3dbd0f56ffc84fc4cffe4@hamcal",
-    "summary": "Black Hills ARC Annual Auction and Flea Market\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "2844fd63396b3ab44d138bb7f62498ac@hamcal",
-    "summary": "Hernando County Amateur Radio Association Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "9b616534ecc5bbee350f906a74119fe4@hamcal",
-    "summary": "Highlands County Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "b7d96e076df00b16d9e0c4ab3cc277b4@hamcal",
-    "summary": "I.A.R.C. Clubs, Ham Radio, Computer, Hobby Fest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "d5b1300ffbc0aa00b438dbe2d022107d@hamcal",
-    "summary": "Livonia Amateur Radio Club Annual Swap & Shop\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "6e4513d679248ad2d3fb51ecff53cca5@hamcal",
-    "summary": "Salem Hamfair\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "bc7b621f031526115e1d8b78bd5e3c29@hamcal",
-    "summary": "Waimea Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-20T00:00:00Z",
-    "end_utc": "2027-02-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "99e426b90f412804a0c4b243fbdd08c9@hamcal",
-    "summary": "13th Annual TECHCON\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "6ac816093cfa24b97d51183b229f80a2@hamcal",
-    "summary": "Batavia Winter Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "abe0baf51ddb68a88fb81a20491bde21@hamcal",
-    "summary": "Cabin Fever Reliever\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c0bbaac9f11c3cdf78f4800bab3de976@hamcal",
-    "summary": "Dalton Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "383792a24f85674d8e03b73dae8674f4@hamcal",
-    "summary": "HAM-CON, ARRL Vermont State Convention\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "cca573253e790b12c18ed5f190450464@hamcal",
-    "summary": "HARC Winter RF Fest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c8f7bd6e9245a616d3629a578bd9ee81@hamcal",
-    "summary": "New Providence Amateur Radio Club Auction and Flea Market \t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "ee3c883fadac3fbda019cc1dd4f9b7ce@hamcal",
-    "summary": "Utah Digital Communications Conference\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-02-27T00:00:00Z",
-    "end_utc": "2027-02-28T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "2f25b75b5f0ac177037e0a56e97ee774@hamcal",
-    "summary": "03/06/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-05T00:00:00Z",
-    "end_utc": "2027-03-06T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "d6c2e7302aa09bc6aeccd2ea5fdce09f@hamcal",
-    "summary": "Arkansas River Valley Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-06T00:00:00Z",
-    "end_utc": "2027-03-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "2ef804ae630b1eb78e58547ec812f955@hamcal",
-    "summary": "Cave City Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-06T00:00:00Z",
-    "end_utc": "2027-03-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "68a4b3ecdf7a683ca291fb207ec42b3e@hamcal",
-    "summary": "Charleston Area Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-06T00:00:00Z",
-    "end_utc": "2027-03-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "7c9a45301948d1265d9b360b9dab15b2@hamcal",
-    "summary": "Elk City Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-06T00:00:00Z",
-    "end_utc": "2027-03-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "3c5a63c239f1cd3ab8a2f223158a3793@hamcal",
-    "summary": "MTARA HAMFEST 2027\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-06T00:00:00Z",
-    "end_utc": "2027-03-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "ae23bd414e5589e3932350c99941cde3@hamcal",
-    "summary": "Southwest Iowa ARC Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-06T00:00:00Z",
-    "end_utc": "2027-03-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "eb495ebcfea9ce3d295c8e9c279338ab@hamcal",
-    "summary": "Sterling Rock Falls Amateur Radio Society ANNUAL HAMFEST\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-07T00:00:00Z",
-    "end_utc": "2027-03-08T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "79fd404ac44a932f4d7d2376315364ef@hamcal",
-    "summary": "03/14/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-12T00:00:00Z",
-    "end_utc": "2027-03-13T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "dc69801f42f29c3fd2a69790e901f0ae@hamcal",
-    "summary": "03/13/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-12T00:00:00Z",
-    "end_utc": "2027-03-13T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "88333433bcd98c4c9787db199ed45d42@hamcal",
-    "summary": "Cherryville Hamfest and Tech Expo\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-13T00:00:00Z",
-    "end_utc": "2027-03-14T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "27b44e64db5abd0d22dcf2f3ac22c666@hamcal",
-    "summary": "Flea at RPI\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-13T00:00:00Z",
-    "end_utc": "2027-03-14T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c98aee29c0a5498b2c7073203c273668@hamcal",
-    "summary": "Mike and Key Electronics Show & Swap Meet\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-13T00:00:00Z",
-    "end_utc": "2027-03-14T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "8906f9ae27bf9a7711a1783744538ac6@hamcal",
-    "summary": "Western Maine Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-13T00:00:00Z",
-    "end_utc": "2027-03-14T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "a0f767de63ef03594ffe11bd55c361bb@hamcal",
-    "summary": "VWS Winterfest 2027\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-14T00:00:00Z",
-    "end_utc": "2027-03-15T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "35babe771b682f2078dd63a1c2061132@hamcal",
-    "summary": "Altus Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "257ece9171c3863aeb61482503adb935@hamcal",
-    "summary": "Central Dakota Amateur Radio Club's 37th Hamfest, ARRL North Dakota State Convention\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "170a5f9c80728e71c197b98c64a7ac6a@hamcal",
-    "summary": "GVARC Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "4f23ca021c08f70fd823507756fe1799@hamcal",
-    "summary": "Lowell Amateur Radio Club Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "dc41ed1f3e1bd127689263453664f570@hamcal",
-    "summary": "MARCIFest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "425a95fa8ee470201fca08411e51207a@hamcal",
-    "summary": "Midwinter Madness Hobby Electronics Show\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "07865cb2c614b93f776a82052433f2cc@hamcal",
-    "summary": "NJARC Hamfest Swapmeet Show\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "d9052b1324d672980c8e920eb3f2f374@hamcal",
-    "summary": "Playground Amateur Radio Club 57th Annual Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "90432abf976c16506aa6bc245f89deda@hamcal",
-    "summary": "Scottsdale ARC Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c618f917a77286db8daf7af11c937402@hamcal",
-    "summary": "Sevier County TN 2027 Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "23c727f266fd41fd029c8f0fcc0dc989@hamcal",
-    "summary": "Stuart Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-20T00:00:00Z",
-    "end_utc": "2027-03-21T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c3fee9a6b5a9182446bc008f5f57c83a@hamcal",
-    "summary": "Toledo Mobile Radio Association Hamfest and Computer Fair\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-03-21T00:00:00Z",
-    "end_utc": "2027-03-22T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "a3f537077a9036d426c9016b341961f0@hamcal",
-    "summary": "04/03/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-02T00:00:00Z",
-    "end_utc": "2027-04-03T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "50e64bc172659cecbfc6af6a795cf2ef@hamcal",
-    "summary": "AC8RC Mini-Swap and Trunk Sale\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-03T00:00:00Z",
-    "end_utc": "2027-04-04T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "b0385fe3044df6456d44e4be5d03a38f@hamcal",
-    "summary": "Honolulu HamFest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-03T00:00:00Z",
-    "end_utc": "2027-04-04T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "9de797cb54e7696355d5e8418434810e@hamcal",
-    "summary": "RARSfest, The Raleigh Hamfest, ARRL Roanoke Division Convention \t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-03T00:00:00Z",
-    "end_utc": "2027-04-04T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "6cce292f8b96aa1cfa32b7fe44308938@hamcal",
-    "summary": "W5MAG Paris Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-03T00:00:00Z",
-    "end_utc": "2027-04-04T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "85cee8cd406eb906ed368f29fd9ac573@hamcal",
-    "summary": "Southington ARA Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-04T00:00:00Z",
-    "end_utc": "2027-04-05T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "003a422e93eb2dd0319e8d291284441d@hamcal",
-    "summary": "Warren County Radio Club Ham Radio Swapfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-10T00:00:00Z",
-    "end_utc": "2027-04-11T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "857640d1675be8e2ce96f2e43b93a940@hamcal",
-    "summary": "Bull Thistle Ham Fest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-10T00:00:00Z",
-    "end_utc": "2027-04-11T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "0a88b393d52e30783f0533d760e6fdab@hamcal",
-    "summary": "Cleveland Amateur Radio Club - STAR-FEST \t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-10T00:00:00Z",
-    "end_utc": "2027-04-11T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "685403bc24ee71c77e3d1b103a40151b@hamcal",
-    "summary": "Cuyahoga Falls Amateur Radio Club 71st Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-10T00:00:00Z",
-    "end_utc": "2027-04-11T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "25d6f4dcbe34c9cd29fd365e917127cb@hamcal",
-    "summary": "Two Rivers Amateur Radio Club 55th Annual Amateur Radio  / Computer Show\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-11T00:00:00Z",
-    "end_utc": "2027-04-12T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "a3f4528cd4454de7e9e9638b2f7bd1f7@hamcal",
-    "summary": "Atlantic Hamfest, ARRL Delaware State Convention\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-17T00:00:00Z",
-    "end_utc": "2027-04-18T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "a2df00bf0ce6a69e2d2d782837db22cb@hamcal",
-    "summary": "Ham Radio University, ARRL Hudson Division Convention\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-17T00:00:00Z",
-    "end_utc": "2027-04-18T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "6059e9528e82beb796ee45383083087d@hamcal",
-    "summary": "TARCFest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-17T00:00:00Z",
-    "end_utc": "2027-04-18T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "62f72a69e13d9a09a3d16b15b1c470cb@hamcal",
-    "summary": "ORC 47th Annual Spring Indoor Swapfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-24T00:00:00Z",
-    "end_utc": "2027-04-25T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "37065c3923892241351fe9f84c035abe@hamcal",
-    "summary": "ECARA Flea Market\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-25T00:00:00Z",
-    "end_utc": "2027-04-26T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "0727442c133c94a052bf096b8bae007a@hamcal",
-    "summary": "05/19/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-05-15T00:00:00Z",
-    "end_utc": "2027-05-16T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "f1f1c2586e2b1384eaf6f7cfebd5d5da@hamcal",
-    "summary": "Wormfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-05-29T00:00:00Z",
-    "end_utc": "2027-05-30T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "03a827ffd2e855297c76e7dfe9029552@hamcal",
-    "summary": "06/06/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-06-04T00:00:00Z",
-    "end_utc": "2027-06-05T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "054b31d4a7bb38ef982256e394684457@hamcal",
-    "summary": "Aurora '27\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-06-05T00:00:00Z",
-    "end_utc": "2027-06-06T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "bc961a1dc9b85de3c0aa3401fd7b8fbd@hamcal",
-    "summary": "Ham Radio Flea Market\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-06-05T00:00:00Z",
-    "end_utc": "2027-06-06T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "03308f867968ab22eaacec7a73ebc3e5@hamcal",
-    "summary": "Starved Rock Radio Club Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-06-06T00:00:00Z",
-    "end_utc": "2027-06-07T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "0c0501e0b1aa6d108e8e1075b97948bc@hamcal",
-    "summary": "Knoxville Hamfest, ARRL Tennessee State Convention\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-06-12T00:00:00Z",
-    "end_utc": "2027-06-13T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "992c0f32fc1f92671450cc05e1f8c8cf@hamcal",
-    "summary": "Auburn Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-07-17T00:00:00Z",
-    "end_utc": "2027-07-18T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c507d7374ab860072cbfb6cbaef8b113@hamcal",
-    "summary": "Van Wert Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-07-18T00:00:00Z",
-    "end_utc": "2027-07-19T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "b1a056ac57394e273255e701442ac155@hamcal",
-    "summary": "07/24/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-07-23T00:00:00Z",
-    "end_utc": "2027-07-24T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "5340b0b7b36f1e925558ec7f31467584@hamcal",
-    "summary": "Roanoke Valley Hamfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-07-31T00:00:00Z",
-    "end_utc": "2027-08-01T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "abad585a4b84bb3d73227ec6cf78c6d9@hamcal",
-    "summary": "TARCFest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-08-02T00:00:00Z",
-    "end_utc": "2027-08-03T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "3e30135df744cc40ce5b03e6028f30c6@hamcal",
-    "summary": "Southeastern Virginia Regional Hamfest and Swap Meet\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-08-07T00:00:00Z",
-    "end_utc": "2027-08-08T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "78655be37f5fe27b32c7c513f6258abc@hamcal",
-    "summary": "77th W3PIE Gabfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-08-14T00:00:00Z",
-    "end_utc": "2027-08-15T00:00:00Z",
-    "source": "arrl-hamfest"
   }
 ]
