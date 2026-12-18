@@ -1,272 +1,5 @@
 [
   {
-    "uid": "be99d875f0ba31e8975da02f183b9e55@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T20:00:00Z",
-    "end_utc": "2026-12-18T21:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "d85d4fc82f4316d48806920792097255@hamcal",
-    "summary": "QCX Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-29T03:00:00Z",
-    "end_utc": "2026-12-29T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "bea62d47a7821c07c34c7202f666624d@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-22T03:00:00Z",
-    "end_utc": "2026-12-22T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "cb0335ae13424f4362f06a350254fdf5@hamcal",
-    "summary": "OK DX RTTY Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-19T00:00:00Z",
-    "end_utc": "2026-12-19T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c9c0d633d78e5c12181496ae608336e8@hamcal",
-    "summary": "NCCC FT4 Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-18T01:00:00Z",
-    "end_utc": "2026-12-18T01:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "196013062af1024c9e12f1aba8cd8fd4@hamcal",
-    "summary": "Worldwide Sideband Activity Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-22T01:00:00Z",
-    "end_utc": "2026-12-22T01:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "2d8792eda0b4a309d1a7fb2d04bf8e0d@hamcal",
-    "summary": "OK1WC Memorial (MWC)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T16:30:00Z",
-    "end_utc": "2026-12-28T17:29:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b66f981f4dfc2bc3dcdf3fa8fbb18c68@hamcal",
-    "summary": "Run for the Bacon QRP Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-20T23:00:00Z",
-    "end_utc": "2026-12-21T01:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "012009a4eaa1dd445b7eaabbbd487cb5@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-23T19:00:00Z",
-    "end_utc": "2026-12-23T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "3b0f23b4bcbeeb2754299b83cd6aef70@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-23T13:00:00Z",
-    "end_utc": "2026-12-23T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f317b601da61dac3a72342cd23ad9c7c@hamcal",
-    "summary": "Worldwide Sideband Activity Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-29T01:00:00Z",
-    "end_utc": "2026-12-29T01:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "fa5a6fd66b1c9ea996c528dab5e5d4ba@hamcal",
-    "summary": "QRP Fox Hunt",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T02:00:00Z",
-    "end_utc": "2026-12-23T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "e7b1d4edd0fa1644c41f5dcabb858bbc@hamcal",
-    "summary": "SKCC Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T00:00:00Z",
-    "end_utc": "2026-12-23T02:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "3fb821d2dc4fb66741ca486afa805204@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-25T20:00:00Z",
-    "end_utc": "2026-12-25T21:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "d0e78a0fc913fdc60b9be60e51a7ab7b@hamcal",
-    "summary": "Phone Weekly Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "phone"
-    ],
-    "mode": "PHONE",
-    "start_utc": "2026-12-30T02:30:00Z",
-    "end_utc": "2026-12-30T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "cf19e723f6c7b0fb83db05497ba525ee@hamcal",
-    "summary": "ARRL Rookie Roundup\\, CW",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-20T18:00:00Z",
-    "end_utc": "2026-12-20T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "922f76efa0a39e2983898fa4fde7c485@hamcal",
-    "summary": "Tuesday's Telegraphy Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-29T19:30:00Z",
-    "end_utc": "2026-12-29T20:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f89253117c751d9a28584ddbc2f38024@hamcal",
-    "summary": "RAC Winter Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-27T00:00:00Z",
-    "end_utc": "2026-12-27T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "1581214d9d57a3fcbc79c45fbf3cfa64@hamcal",
-    "summary": "Bogor Old and New Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-31T09:00:00Z",
-    "end_utc": "2026-12-31T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "997801ed1201a3211551af8e52ca4748@hamcal",
-    "summary": "Tuesday's Telegraphy Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-22T19:30:00Z",
-    "end_utc": "2026-12-22T20:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
     "uid": "ef70efb18bcdba1cdf559cb448fa0352@hamcal",
     "summary": "ICWC Medium Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -294,247 +27,6 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "124ed7c8858ac0ae1a8176524cd811cc@hamcal",
-    "summary": "QRP Fox Hunt",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T02:00:00Z",
-    "end_utc": "2026-12-18T03:30:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "64b52d4c1c8fcb380dd9908641e53f96@hamcal",
-    "summary": "QCX Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T19:00:00Z",
-    "end_utc": "2026-12-28T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f435f216c83573cfa0059ad3f2313991@hamcal",
-    "summary": "YOTA Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T10:00:00Z",
-    "end_utc": "2026-12-28T21:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "00b4ed5110e23cdfa1948ddabdc60bd5@hamcal",
-    "summary": "K1USN Slow Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T00:00:00Z",
-    "end_utc": "2026-12-28T01:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "7ff23340a3215a5236eb5877734c2d17@hamcal",
-    "summary": "Weekly RTTY Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-18T01:45:00Z",
-    "end_utc": "2026-12-18T02:15:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "26c6e32341ab0ad9c78bbac219d0c09d@hamcal",
-    "summary": "AGB-Party Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T16:00:00Z",
-    "end_utc": "2026-12-18T17:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "cb9e7a66ae941f8f35023fd21a1b3942@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-21T19:00:00Z",
-    "end_utc": "2026-12-21T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "9929ca854f6f64e98e24f6c3dfd953c4@hamcal",
-    "summary": "NCCC Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-25T02:30:00Z",
-    "end_utc": "2026-12-25T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "a6fdd377bb1e8116bfd3c8fc8aa34457@hamcal",
-    "summary": "Mini-Test 80",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-30T18:00:00Z",
-    "end_utc": "2026-12-30T18:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f7428f2864e4698a16bd94f2e7b62d49@hamcal",
-    "summary": "Phone Weekly Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "phone"
-    ],
-    "mode": "PHONE",
-    "start_utc": "2026-12-23T02:30:00Z",
-    "end_utc": "2026-12-23T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "abfe22ea1f936eb2fe7c4f1f502f7605@hamcal",
-    "summary": "Mini-Test 80",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T18:00:00Z",
-    "end_utc": "2026-12-23T18:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b31c2536f9b1ef919b983fbec6737473@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-28T13:00:00Z",
-    "end_utc": "2026-12-28T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "503e4e737b36509984971b73e3267f75@hamcal",
-    "summary": "Original QRP Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-26T15:00:00Z",
-    "end_utc": "2026-12-27T15:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "9475637cd4273edd342b8dd2a38f22fe@hamcal",
-    "summary": "Weekly RTTY Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "digital"
-    ],
-    "mode": "DIGITAL",
-    "start_utc": "2026-12-25T01:45:00Z",
-    "end_utc": "2026-12-25T02:15:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "5f0654c5dd445ddfac4141edd6179147@hamcal",
-    "summary": "A1Club AWT",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-23T11:45:00Z",
-    "end_utc": "2026-12-23T13:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c0fe7b20cb16b065f093d23d3c5a668f@hamcal",
-    "summary": "ICWC Medium Speed Test",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-29T03:00:00Z",
-    "end_utc": "2026-12-29T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "f5881f200f3bec35bd1423b78a85efc8@hamcal",
-    "summary": "9A DX Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-19T14:00:00Z",
-    "end_utc": "2026-12-20T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "246cd7785e46e1fee0159b169e121bd8@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-31T07:00:00Z",
-    "end_utc": "2026-12-31T08:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
     "uid": "3af13d7d425fc8652de34126940452cb@hamcal",
     "summary": "ICWC Medium Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -546,19 +38,6 @@
     "mode": "CW",
     "start_utc": "2026-12-28T19:00:00Z",
     "end_utc": "2026-12-28T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "479d86502e43fbcae424efa72a6e8f33@hamcal",
-    "summary": "QCX Challenge",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-28T13:00:00Z",
-    "end_utc": "2026-12-28T14:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -576,6 +55,126 @@
     "source": "wa7bnm-gcal"
   },
   {
+    "uid": "196013062af1024c9e12f1aba8cd8fd4@hamcal",
+    "summary": "Worldwide Sideband Activity Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-22T01:00:00Z",
+    "end_utc": "2026-12-22T01:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "479d86502e43fbcae424efa72a6e8f33@hamcal",
+    "summary": "QCX Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T13:00:00Z",
+    "end_utc": "2026-12-28T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f7428f2864e4698a16bd94f2e7b62d49@hamcal",
+    "summary": "Phone Weekly Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "phone"
+    ],
+    "mode": "PHONE",
+    "start_utc": "2026-12-23T02:30:00Z",
+    "end_utc": "2026-12-23T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d0e78a0fc913fdc60b9be60e51a7ab7b@hamcal",
+    "summary": "Phone Weekly Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "phone"
+    ],
+    "mode": "PHONE",
+    "start_utc": "2026-12-30T02:30:00Z",
+    "end_utc": "2026-12-30T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "9475637cd4273edd342b8dd2a38f22fe@hamcal",
+    "summary": "Weekly RTTY Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-25T01:45:00Z",
+    "end_utc": "2026-12-25T02:15:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "64b52d4c1c8fcb380dd9908641e53f96@hamcal",
+    "summary": "QCX Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T19:00:00Z",
+    "end_utc": "2026-12-28T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f5881f200f3bec35bd1423b78a85efc8@hamcal",
+    "summary": "9A DX Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-19T14:00:00Z",
+    "end_utc": "2026-12-20T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "3fb821d2dc4fb66741ca486afa805204@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-25T20:00:00Z",
+    "end_utc": "2026-12-25T21:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f317b601da61dac3a72342cd23ad9c7c@hamcal",
+    "summary": "Worldwide Sideband Activity Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-29T01:00:00Z",
+    "end_utc": "2026-12-29T01:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
     "uid": "d1b20c5ea07d0ee597f3b56320442690@hamcal",
     "summary": "K1USN Slow Speed Test",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -586,6 +185,312 @@
     "mode": "",
     "start_utc": "2026-12-21T00:00:00Z",
     "end_utc": "2026-12-21T01:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "cb9e7a66ae941f8f35023fd21a1b3942@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-21T19:00:00Z",
+    "end_utc": "2026-12-21T20:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "bea62d47a7821c07c34c7202f666624d@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-22T03:00:00Z",
+    "end_utc": "2026-12-22T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "922f76efa0a39e2983898fa4fde7c485@hamcal",
+    "summary": "Tuesday's Telegraphy Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-29T19:30:00Z",
+    "end_utc": "2026-12-29T20:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "cb0335ae13424f4362f06a350254fdf5@hamcal",
+    "summary": "OK DX RTTY Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "digital"
+    ],
+    "mode": "DIGITAL",
+    "start_utc": "2026-12-19T00:00:00Z",
+    "end_utc": "2026-12-19T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "3b0f23b4bcbeeb2754299b83cd6aef70@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-23T13:00:00Z",
+    "end_utc": "2026-12-23T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "fa5a6fd66b1c9ea996c528dab5e5d4ba@hamcal",
+    "summary": "QRP Fox Hunt",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T02:00:00Z",
+    "end_utc": "2026-12-23T03:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "503e4e737b36509984971b73e3267f75@hamcal",
+    "summary": "Original QRP Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-26T15:00:00Z",
+    "end_utc": "2026-12-27T15:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f89253117c751d9a28584ddbc2f38024@hamcal",
+    "summary": "RAC Winter Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-27T00:00:00Z",
+    "end_utc": "2026-12-27T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "be99d875f0ba31e8975da02f183b9e55@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-18T20:00:00Z",
+    "end_utc": "2026-12-18T21:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "2d8792eda0b4a309d1a7fb2d04bf8e0d@hamcal",
+    "summary": "OK1WC Memorial (MWC)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T16:30:00Z",
+    "end_utc": "2026-12-28T17:29:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "a6fdd377bb1e8116bfd3c8fc8aa34457@hamcal",
+    "summary": "Mini-Test 80",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-30T18:00:00Z",
+    "end_utc": "2026-12-30T18:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "d85d4fc82f4316d48806920792097255@hamcal",
+    "summary": "QCX Challenge",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-29T03:00:00Z",
+    "end_utc": "2026-12-29T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "997801ed1201a3211551af8e52ca4748@hamcal",
+    "summary": "Tuesday's Telegraphy Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-22T19:30:00Z",
+    "end_utc": "2026-12-22T20:30:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "c0fe7b20cb16b065f093d23d3c5a668f@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-29T03:00:00Z",
+    "end_utc": "2026-12-29T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "00b4ed5110e23cdfa1948ddabdc60bd5@hamcal",
+    "summary": "K1USN Slow Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T00:00:00Z",
+    "end_utc": "2026-12-28T01:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "1581214d9d57a3fcbc79c45fbf3cfa64@hamcal",
+    "summary": "Bogor Old and New Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-31T09:00:00Z",
+    "end_utc": "2026-12-31T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "246cd7785e46e1fee0159b169e121bd8@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-31T07:00:00Z",
+    "end_utc": "2026-12-31T08:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "e7b1d4edd0fa1644c41f5dcabb858bbc@hamcal",
+    "summary": "SKCC Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T00:00:00Z",
+    "end_utc": "2026-12-23T02:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "5f0654c5dd445ddfac4141edd6179147@hamcal",
+    "summary": "A1Club AWT",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-23T11:45:00Z",
+    "end_utc": "2026-12-23T13:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "9929ca854f6f64e98e24f6c3dfd953c4@hamcal",
+    "summary": "NCCC Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-25T02:30:00Z",
+    "end_utc": "2026-12-25T03:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "b66f981f4dfc2bc3dcdf3fa8fbb18c68@hamcal",
+    "summary": "Run for the Bacon QRP Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-20T23:00:00Z",
+    "end_utc": "2026-12-21T01:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "cf19e723f6c7b0fb83db05497ba525ee@hamcal",
+    "summary": "ARRL Rookie Roundup\\, CW",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-20T18:00:00Z",
+    "end_utc": "2026-12-20T23:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "f435f216c83573cfa0059ad3f2313991@hamcal",
+    "summary": "YOTA Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-28T10:00:00Z",
+    "end_utc": "2026-12-28T21:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -602,7 +507,34 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "9b2c0b756d133de0d3c368a65239125f@hamcal",
+    "uid": "b31c2536f9b1ef919b983fbec6737473@hamcal",
+    "summary": "ICWC Medium Speed Test",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-28T13:00:00Z",
+    "end_utc": "2026-12-28T14:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "26c6e32341ab0ad9c78bbac219d0c09d@hamcal",
+    "summary": "AGB-Party Contest",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-18T16:00:00Z",
+    "end_utc": "2026-12-18T17:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "012009a4eaa1dd445b7eaabbbd487cb5@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -611,34 +543,47 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-24T03:00:00Z",
-    "end_utc": "2026-12-24T04:00:00Z",
+    "start_utc": "2026-12-23T19:00:00Z",
+    "end_utc": "2026-12-23T20:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "b7dd0295668b1b86fb0596f5c1890571@hamcal",
-    "summary": "NTC QSO Party",
+    "uid": "abfe22ea1f936eb2fe7c4f1f502f7605@hamcal",
+    "summary": "Mini-Test 80",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-17T19:00:00Z",
-    "end_utc": "2026-12-17T20:00:00Z",
+    "start_utc": "2026-12-23T18:00:00Z",
+    "end_utc": "2026-12-23T18:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "58d8aa38ac779583ccd8fce689588e9c@hamcal",
-    "summary": "NCCC Sprint",
+    "uid": "220624ced96643f7666243f2df99b742@hamcal",
+    "summary": "RAEM Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-18T02:30:00Z",
-    "end_utc": "2026-12-18T03:00:00Z",
+    "start_utc": "2026-12-27T00:00:00Z",
+    "end_utc": "2026-12-27T11:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "c269ba6ae101869c2654383bda2af170@hamcal",
+    "summary": "Feld Hell Sprint",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-19T00:00:00Z",
+    "end_utc": "2026-12-19T23:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -656,32 +601,6 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "4d7562e85b8e5941c33715ccd14be937@hamcal",
-    "summary": "Walk for the Bacon QRP Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-18T02:00:00Z",
-    "end_utc": "2026-12-18T03:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "c269ba6ae101869c2654383bda2af170@hamcal",
-    "summary": "Feld Hell Sprint",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-19T00:00:00Z",
-    "end_utc": "2026-12-19T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
     "uid": "4283e34f5d533fd904ad315ed8e9e547@hamcal",
     "summary": "OK1WC Memorial (MWC)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -695,7 +614,20 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "8e80418b6c0e0d319800983411263d6b@hamcal",
+    "uid": "2eebf878d29eba5dd766eda447f65bbc@hamcal",
+    "summary": "Mini-Test 40",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2026-12-30T17:00:00Z",
+    "end_utc": "2026-12-30T17:59:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "9b2c0b756d133de0d3c368a65239125f@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -704,8 +636,22 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-31T03:00:00Z",
-    "end_utc": "2026-12-31T04:00:00Z",
+    "start_utc": "2026-12-24T03:00:00Z",
+    "end_utc": "2026-12-24T04:00:00Z",
+    "source": "wa7bnm-gcal"
+  },
+  {
+    "uid": "21533f81f0ca8a06123889033d719977@hamcal",
+    "summary": "CWops Test (CWT)",
+    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
+    "url": "",
+    "categories": [
+      "contest",
+      "cw"
+    ],
+    "mode": "CW",
+    "start_utc": "2026-12-30T13:00:00Z",
+    "end_utc": "2026-12-30T14:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
@@ -723,32 +669,6 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "c653545310427c69495405bb3ba2963b@hamcal",
-    "summary": "DARC Christmas Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-26T08:30:00Z",
-    "end_utc": "2026-12-26T10:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "2eebf878d29eba5dd766eda447f65bbc@hamcal",
-    "summary": "Mini-Test 40",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-30T17:00:00Z",
-    "end_utc": "2026-12-30T17:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
     "uid": "e823a8d3935f914b67e74f3a41b6b34e@hamcal",
     "summary": "Stew Perry Topband Challenge",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
@@ -762,20 +682,20 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "220624ced96643f7666243f2df99b742@hamcal",
-    "summary": "RAEM Contest",
+    "uid": "c653545310427c69495405bb3ba2963b@hamcal",
+    "summary": "DARC Christmas Contest",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
     "categories": [
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-27T00:00:00Z",
-    "end_utc": "2026-12-27T11:59:00Z",
+    "start_utc": "2026-12-26T08:30:00Z",
+    "end_utc": "2026-12-26T10:59:00Z",
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "21533f81f0ca8a06123889033d719977@hamcal",
+    "uid": "8e80418b6c0e0d319800983411263d6b@hamcal",
     "summary": "CWops Test (CWT)",
     "description": "//www.contestcalendar.com/contestdetails.php?ref=",
     "url": "",
@@ -784,8 +704,8 @@
       "cw"
     ],
     "mode": "CW",
-    "start_utc": "2026-12-30T13:00:00Z",
-    "end_utc": "2026-12-30T14:00:00Z",
+    "start_utc": "2026-12-31T03:00:00Z",
+    "end_utc": "2026-12-31T04:00:00Z",
     "source": "wa7bnm-gcal"
   },
   {
