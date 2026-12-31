@@ -13,101 +13,6 @@
     "source": "wa7bnm-gcal"
   },
   {
-    "uid": "246cd7785e46e1fee0159b169e121bd8@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-31T07:00:00Z",
-    "end_utc": "2026-12-31T08:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "add7e1f87e1d6d741db7d28580b2e081@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-30T19:00:00Z",
-    "end_utc": "2026-12-30T20:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "a6fdd377bb1e8116bfd3c8fc8aa34457@hamcal",
-    "summary": "Mini-Test 80",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-30T18:00:00Z",
-    "end_utc": "2026-12-30T18:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "631a68d2d018c9359d569bd9b70a3624@hamcal",
-    "summary": "A1Club AWT",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-30T11:45:00Z",
-    "end_utc": "2026-12-30T13:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "2eebf878d29eba5dd766eda447f65bbc@hamcal",
-    "summary": "Mini-Test 40",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-30T17:00:00Z",
-    "end_utc": "2026-12-30T17:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "8e80418b6c0e0d319800983411263d6b@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-31T03:00:00Z",
-    "end_utc": "2026-12-31T04:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "21533f81f0ca8a06123889033d719977@hamcal",
-    "summary": "CWops Test (CWT)",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest",
-      "cw"
-    ],
-    "mode": "CW",
-    "start_utc": "2026-12-30T13:00:00Z",
-    "end_utc": "2026-12-30T14:00:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
     "uid": "b0a07276d39e8835b325a0822379f9a1@hamcal",
     "summary": "20",
     "description": "",
@@ -966,6 +871,19 @@
     "source": "arrl-hamfest"
   },
   {
+    "uid": "bc48f0a6c75cfbacc89a5112c1cbaae9@hamcal",
+    "summary": "FredFest 2027\t\t\t\r",
+    "description": "",
+    "url": "https://www.arrl.org/hamfests/search",
+    "categories": [
+      "hamfest"
+    ],
+    "mode": "",
+    "start_utc": "2027-03-13T00:00:00Z",
+    "end_utc": "2027-03-14T00:00:00Z",
+    "source": "arrl-hamfest"
+  },
+  {
     "uid": "c98aee29c0a5498b2c7073203c273668@hamcal",
     "summary": "Mike and Key Electronics Show & Swap Meet\t\t\t\r",
     "description": "",
@@ -1345,19 +1263,6 @@
   {
     "uid": "003a422e93eb2dd0319e8d291284441d@hamcal",
     "summary": "Warren County Radio Club Ham Radio Swapfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-10T00:00:00Z",
-    "end_utc": "2027-04-11T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "857640d1675be8e2ce96f2e43b93a940@hamcal",
-    "summary": "Bull Thistle Ham Fest\t\t\t\r",
     "description": "",
     "url": "https://www.arrl.org/hamfests/search",
     "categories": [
