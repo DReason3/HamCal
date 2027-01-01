@@ -1,19 +1,6 @@
 [
   {
-    "uid": "1581214d9d57a3fcbc79c45fbf3cfa64@hamcal",
-    "summary": "Bogor Old and New Contest",
-    "description": "//www.contestcalendar.com/contestdetails.php?ref=",
-    "url": "",
-    "categories": [
-      "contest"
-    ],
-    "mode": "",
-    "start_utc": "2026-12-31T09:00:00Z",
-    "end_utc": "2026-12-31T23:59:00Z",
-    "source": "wa7bnm-gcal"
-  },
-  {
-    "uid": "b0a07276d39e8835b325a0822379f9a1@hamcal",
+    "uid": "9c519ccde48ddd55f742a9cbecd77c69@hamcal",
     "summary": "20",
     "description": "",
     "url": "https://www.sk3bg.se/contest/",
@@ -21,22 +8,35 @@
       "contest"
     ],
     "mode": "",
-    "start_utc": "2026-12-30T00:00:00Z",
-    "end_utc": "2027-01-01T00:00:00Z",
+    "start_utc": "2027-01-30T00:00:00Z",
+    "end_utc": "2027-02-01T00:00:00Z",
     "source": "sm3cer"
   },
   {
-    "uid": "a1389ba771de9b5ebae51719151eb443@hamcal",
-    "summary": "ARRL Field Day",
+    "uid": "4dfc616a1b6c1cfe971e8011db275e2f@hamcal",
+    "summary": "12",
     "description": "",
-    "url": "https://www.arrl.org/field-day",
+    "url": "https://www.sk3bg.se/contest/",
     "categories": [
-      "field-day"
+      "contest"
     ],
     "mode": "",
-    "start_utc": "2026-06-27T00:00:00Z",
-    "end_utc": "2026-06-29T00:00:00Z",
-    "source": "arrl-field-day"
+    "start_utc": "2027-01-15T00:00:00Z",
+    "end_utc": "2027-01-17T00:00:00Z",
+    "source": "sm3cer"
+  },
+  {
+    "uid": "466be89da76285dec553309b8d6b0427@hamcal",
+    "summary": "2",
+    "description": "",
+    "url": "https://www.sk3bg.se/contest/",
+    "categories": [
+      "contest"
+    ],
+    "mode": "",
+    "start_utc": "2027-01-06T00:00:00Z",
+    "end_utc": "2027-01-08T00:00:00Z",
+    "source": "sm3cer"
   },
   {
     "uid": "9be97184a95ed0f1efd9e8a71b74caba@hamcal",
@@ -49,6 +49,19 @@
     "mode": "",
     "start_utc": "2027-06-26T00:00:00Z",
     "end_utc": "2027-06-28T00:00:00Z",
+    "source": "arrl-field-day"
+  },
+  {
+    "uid": "8253129d7ac9d75d16e27a9ff499f3a5@hamcal",
+    "summary": "ARRL Field Day",
+    "description": "",
+    "url": "https://www.arrl.org/field-day",
+    "categories": [
+      "field-day"
+    ],
+    "mode": "",
+    "start_utc": "2028-06-24T00:00:00Z",
+    "end_utc": "2028-06-26T00:00:00Z",
     "source": "arrl-field-day"
   },
   {
@@ -270,6 +283,19 @@
     "mode": "",
     "start_utc": "2027-01-30T00:00:00Z",
     "end_utc": "2027-01-31T00:00:00Z",
+    "source": "arrl-hamfest"
+  },
+  {
+    "uid": "701eff9891bfc7d928b332da5dfe7dd9@hamcal",
+    "summary": "LIMARC Virtual Hamfest\t\t\t\r",
+    "description": "",
+    "url": "https://www.arrl.org/hamfests/search",
+    "categories": [
+      "hamfest"
+    ],
+    "mode": "",
+    "start_utc": "2027-01-31T00:00:00Z",
+    "end_utc": "2027-02-01T00:00:00Z",
     "source": "arrl-hamfest"
   },
   {
@@ -1183,6 +1209,19 @@
     "source": "arrl-hamfest"
   },
   {
+    "uid": "f1ebf5e929b8b3246dc3e6ed7c640e1e@hamcal",
+    "summary": "LARCfest\t\t\t\r",
+    "description": "",
+    "url": "https://www.arrl.org/hamfests/search",
+    "categories": [
+      "hamfest"
+    ],
+    "mode": "",
+    "start_utc": "2027-04-03T00:00:00Z",
+    "end_utc": "2027-04-04T00:00:00Z",
+    "source": "arrl-hamfest"
+  },
+  {
     "uid": "9de797cb54e7696355d5e8418434810e@hamcal",
     "summary": "RARSfest, The Raleigh Hamfest, ARRL Roanoke Division Convention \t\t\t\r",
     "description": "",
@@ -1245,32 +1284,6 @@
     "mode": "",
     "start_utc": "2027-04-08T00:00:00Z",
     "end_utc": "2027-04-09T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "c6034e9f81662dd6474104fd4230215c@hamcal",
-    "summary": "04/10/2027\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-09T00:00:00Z",
-    "end_utc": "2027-04-10T00:00:00Z",
-    "source": "arrl-hamfest"
-  },
-  {
-    "uid": "003a422e93eb2dd0319e8d291284441d@hamcal",
-    "summary": "Warren County Radio Club Ham Radio Swapfest\t\t\t\r",
-    "description": "",
-    "url": "https://www.arrl.org/hamfests/search",
-    "categories": [
-      "hamfest"
-    ],
-    "mode": "",
-    "start_utc": "2027-04-10T00:00:00Z",
-    "end_utc": "2027-04-11T00:00:00Z",
     "source": "arrl-hamfest"
   }
 ]
